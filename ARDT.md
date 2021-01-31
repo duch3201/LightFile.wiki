@@ -37,7 +37,7 @@ it is extremely important to leave it in order!
 
 `**do you want to delete the original file? > 151.txt**`
 
-`**elapsed time:** > 181.txt`
+`**elapsed time: > 181.txt**`
 
 ***
 So now that you followed all these steps your translated version should work
