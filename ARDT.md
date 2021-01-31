@@ -39,10 +39,6 @@ it is extremely important to leave it in order!
 
 `**elapsed time:** > 181.txt`
 
-
-
-
-the > 181.txt is the filename that this line should have in the lang folder
 ***
 So now that you followed all these steps your translated version should work
 however if you encounter any bugs please report them
