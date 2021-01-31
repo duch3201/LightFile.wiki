@@ -1,1 +1,5 @@
-Welcome to the LightFile wiki!
+# Welcome to the LightFile wiki!
+
+***
+
+here you will learn about how certian parts of LightFile work!
