@@ -1,54 +1,23 @@
-# ARDT (pronounced: "ART") is a translation technology that makes translating the app eazy!
+# ARDT (pronounced: "ART") is a translation technology that makes translating the app easy!
 
 ## How to add a laungage to LightFile
 
-1. create a folder in the "lang" directory with the name of the language but written in short I.e ENG, PL, POR etc (please keep the folder name to max three characters)
+1. Create a folder in the "lang" directory with the name of the language but written in short I.e ENG, PL, POR etc (please keep the folder name to max three characters)
 
-2. Then go to the config.py file and add/edit
+2. Go to the config.py file and add/edit
 
-here add the language to the print statement so the user will know what options are there
+Add the folder name here.
 ```
-print("english=ENG, polish=PL, YOUR TEXT HERE")
+languages_short = ["ENG", "PL", "POR", "FOLDER NAME HERE"]
 ```
-after that add this IF statement, please keep in mind that both of these "YOUR LANGUAGE HERE" should be uppercase
+After that, add the complete name of the language here:
 ```
-if(config1 == "YOUR LANGUAGE HERE"):
-    config_languages.write("YOUR LANGUAGE HERE")
-```
-
-and now here comes the fun part
-
-3. Go to the comrfile.py file and find **variables**
-```
-#----|variables|----
-File_ext = ".lfc"
-chunksize = 1024
-root_path = '/'
-languages_folder = "lang"
-languageENG = "ENG"
-languagePL = "PL"
-```
-here add your language as a variable like languageLANGCODEHERE = "LANGCODEHERE"
-
-just replace the LANGCODEHERE with the same name as the folder before
-
-4. Go to the comrfile.py file once again and find ****ARDT config file check****
-in there add this code below
-
-```
-try:
-    if(config_file == "LANGCODEHERE"):
-        os.chdir(root_path)
-        os.chdir(app_root_path)
-        os.chdir(languages_folder)
-        os.chdir(languageLANGCODEHERE)
-except FileNotFoundError:
-    print("could not find the config file!")
-    time.sleep(5)
-    exit()
+languages_long  = ["English", "Polish", "Portuguese", "LANGUAGE NAME HERE"]
 ```
 
-5. Now all you have to do is to translate the text that is in the app. here is everything that needs to be translated
+it is extremely important to leave it in order!
+
+4. Now all you have to do is to translate the text that is in the app. here is everything that needs to be translated
 
 `Selected to compress. Enter the input file > 88.txt`
 
@@ -66,7 +35,9 @@ except FileNotFoundError:
 
 `**Insert the new compressed file name > 145.txt**`
 
-`**do you want to delete the original file? > 181.txt**`
+`**do you want to delete the original file? > 151.txt**`
+
+`**elapsed time:** > 181.txt`
 
 
 
