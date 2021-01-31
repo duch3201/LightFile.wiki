@@ -17,7 +17,7 @@ languages_long  = ["English", "Polish", "Portuguese", "LANGUAGE NAME HERE"]
 
 it is extremely important to leave it in order!
 
-4. Now all you have to do is to translate the text that is in the app. here is everything that needs to be translated
+3. Now all you have to do is to translate the text that is in the app. here is everything that needs to be translated
 
 `Selected to compress. Enter the input file > 88.txt`
 
