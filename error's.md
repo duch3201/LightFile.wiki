@@ -29,11 +29,11 @@ try to open lightfile as a administrator
 happens when a unknown error accured and the application needs to close
 
 ##error: 12 
-could not find translation files!
+`could not find translation files!`
 
 happens when the files that require the ARDT function to work are either missing or are corrupted
 
 ##error: 7
-could not find the config file!
+`could not find the config file!`
 
 happens when the config file for ARTD is missing or is corrupted
