@@ -31,13 +31,13 @@ it is extremely important to leave it in order!
 
 `raw size: > 125.txt`
 
-`**comppresed size: > 140.txt**`
+`comppresed size: > 140.txt`
 
-`**Insert the new compressed file name > 145.txt**`
+`Insert the new compressed file name > 145.txt`
 
-`**do you want to delete the original file? > 151.txt**`
+`do you want to delete the original file? > 151.txt`
 
-`**elapsed time: > 181.txt**`
+`elapsed time: > 181.txt`
 
 ***
 So now that you followed all these steps your translated version should work
