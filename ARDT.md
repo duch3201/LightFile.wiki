@@ -21,15 +21,15 @@ it is extremely important to leave it in order!
 
 `Selected to compress. Enter the input file > 88.txt`
 
+`Enter the path to the output folder > 90.txt`
+
 `This Directory does not exist! > 111.txt`
 
 `is not a directory! > 114.txt`
 
 `You do not have permissions to change this file > 117.txt `
 
-`Enter the path to the output folder > 90.txt`
-
-`raw size: > 125.txt`
+`raw size: > 129.txt`
 
 `comppresed size: > 140.txt`
 
