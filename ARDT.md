@@ -39,6 +39,8 @@ it is extremely important to leave it in order!
 
 `elapsed time: > 181.txt`
 
+repeat the same process for the **decompression** directory but change the meaning of some sentences to involve decompression
+
 ***
 So now that you followed all these steps your translated version should work
 however if you encounter any bugs please report them
