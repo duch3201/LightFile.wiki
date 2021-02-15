@@ -1,5 +1,8 @@
 # ARDT (pronounced: "ART") is a translation technology that makes translating the app easy!
 
+### note: ARDT is not present in beta 1.2
+
+
 ## How to add a laungage to LightFile
 
 1. Create a folder in the "lang" directory with the name of the language but written in short I.e ENG, PL, POR etc (please keep the folder name to max three characters)
