@@ -1,6 +1,6 @@
 # ARDT (pronounced: "ART") is a translation technology that makes translating the app easy!
 
-### note: ARDT is not present in beta 1.2
+### note: ARDT is not present in version 1.0
 
 
 ## How to add a laungage to LightFile
