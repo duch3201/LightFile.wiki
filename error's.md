@@ -10,7 +10,7 @@ the app caught a critical error which it could not recover from
 
 `This file does not exist!`
 
-happens when you try to compress a file that doesn't exist, make sure there are no speling mistakes
+happens when you try to compress/decompress a file that doesn't exist, make sure there are no speling mistakes
 
 ## error: 2
 `This directory does not exists!`
@@ -33,3 +33,10 @@ try to open lightfile as a administrator
 `could not find translation files!`
 
 happens when the files that require the ARDT function to work are either missing or are corrupted
+
+## error: 6
+`could not find the history file!`
+
+a harmless error, the app will continue with out it. Just keep in mind that the app will not remember the past filenames and you will have to rename
+
+them after decompression
